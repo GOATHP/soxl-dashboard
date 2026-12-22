@@ -1,18 +1,14 @@
 {
  "symbol": "SOXL",
- "price": 45.27,
- "prevClose": 45.1,
- "change": 0.17,
- "changePct": 0.38,
- "asOf": "2026-12-18T21:00:00Z",
+ "price": 44.24,
+ "prevClose": 45.27,
+ "change": -1.03,
+ "changePct": -2.28,
+ "asOf": "2026-12-21T21:00:00Z",
  "low52": 24.61,
  "high52": 302.0,
  "source": "Yahoo Finance",
  "daily": [
-  {
-   "date": "2026-06-16",
-   "close": 226.19
-  },
   {
    "date": "2026-06-17",
    "close": 233.86
@@ -528,6 +524,10 @@
   {
    "date": "2026-12-18",
    "close": 45.27
+  },
+  {
+   "date": "2026-12-21",
+   "close": 44.24
   }
  ]
 }
